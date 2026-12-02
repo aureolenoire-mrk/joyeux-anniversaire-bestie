@@ -184,7 +184,7 @@ section{padding:90px 7vw;position:relative}
 <section class="closing">
     <div class="heart-anim reveal">♥</div>
     <h3 class="reveal">À toi et à notre amitié, aujourd'hui et toujours.</h3>
-    <p class="small reveal">fait avec soin, pour toi Sèna Hermionne DANSOU</p>
+    <p class="small reveal">fait avec soin de la part de Laura, pour toi Foumilayo Senan Hermione DANSOU ! </p>
   <div style="margin-top:40px"><button class="btn" id="wish">✨ FAIS UN VŒU ✨</button><p class="hand" id="wishMsg" style="opacity:0;transition:opacity 1s;color:var(--gold);margin-top:18px">Ton vœu s'envole vers les étoiles ✨</p></div></section>
 </main>
 <audio id="bgMusic" src="happy-birthday-508020.mp3" preload="auto"></audio><audio id="bgMusic2" src="happy-birthday-song-449684.mp3" preload="auto"></audio>
@@ -219,13 +219,12 @@ $('goHeart').onclick=()=>{$('s1').classList.add('off');$('heartScr').classList.r
 $('heart').onclick=()=>{const r=$('heart').getBoundingClientRect();clearInterval(rainH);$('heartScr').classList.add('go');bloom(r.left+r.width/2,r.top+r.height/2);startMusic();setTimeout(()=>{$('heartScr').classList.add('off');$('main').classList.add('on');document.body.classList.remove('lock');revealOnScroll()},2500)};
 // ---------- Galerie : remplace les photos et les légendes ici ----------
 const photos = [
-    { src: "photo1.jpg", caption: "un joli sourire" },
-    { src: "photo2.jpg", caption: "un moment simple" },
-    { src: "photo3.jpg", caption: "un souvenir précieux" },
-    { src: "photo4.jpg", caption: "une beauté éclatante" },
-    { src: "photo5.jpg", caption: "juste toi" },
-    { src: "photo6.jpg", caption: "tu t'en souviens?" },
-    { src: "photo7.jpg", caption: "Just Me and You" }
+    { src: "hermione01.jpg", caption: "Ma bestie, mon rayon de soleil ❤️" },
+    { src: "hermione02.jpg", caption: "Ce sourire que j'adore 😊" },
+    { src: "hermione03.jpg", caption: "Une année de plus, toujours aussi belle 💕" },
+    { src: "hermione04.jpg", caption: "Trop belle pour une seule photo 💖" },
+    { src: "hermione05.jpg", caption: "You and me forever 🤞😍" },
+    { src: "hermione06.jpg", caption: "En souvenir des bons moments 💗, joyeux anniversaire ma chérie" }
   ];
 const gallery=$('gallery'),lightbox=$('lightbox');
 let cur=0;
