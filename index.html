@@ -219,12 +219,12 @@ $('goHeart').onclick=()=>{$('s1').classList.add('off');$('heartScr').classList.r
 $('heart').onclick=()=>{const r=$('heart').getBoundingClientRect();clearInterval(rainH);$('heartScr').classList.add('go');bloom(r.left+r.width/2,r.top+r.height/2);startMusic();setTimeout(()=>{$('heartScr').classList.add('off');$('main').classList.add('on');document.body.classList.remove('lock');revealOnScroll()},2500)};
 // ---------- Galerie : remplace les photos et les légendes ici ----------
 const photos = [
-    { src: "hermione01.jpg", caption: "Ma bestie, mon rayon de soleil ❤️" },
+    { src: "hermione01.jpg", caption: "Ma bestie, mon rayon de soleil ☀️❤️" },
     { src: "hermione02.jpg", caption: "Ce sourire que j'adore 😊" },
     { src: "hermione03.jpg", caption: "Une année de plus, toujours aussi belle 💕" },
     { src: "hermione04.jpg", caption: "Trop belle pour une seule photo 💖" },
     { src: "hermione05.jpg", caption: "You and me forever 🤞😍" },
-    { src: "hermione06.jpg", caption: "En souvenir des bons moments 💗, joyeux anniversaire ma chérie" }
+    { src: "hermione06.jpg", caption: "En souvenir des bons moments 💗, joyeux anniversaire ma chérie ❣️🎉" }
   ];
 const gallery=$('gallery'),lightbox=$('lightbox');
 let cur=0;
